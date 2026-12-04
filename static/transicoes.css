@@ -1,0 +1,29 @@
+/* Sol&Lua Tools — transições discretas.
+   23/10/2026: a 1ª versão (troca de página do navegador + deslocamentos e zoom) deixou o texto "feio e borrado"
+   (palavras do usuário): a troca de página esmaecia uma FOTO da tela e os deslocamentos/escala desfocam a letra
+   durante a animação. Regra agora: só OPACIDADE e COR, curtas; nada de transform em texto; nada de @view-transition.
+   Quem pede menos movimento no Windows (prefers-reduced-motion) não vê animação nenhuma. */
+
+:root{--sl-t-rapida:120ms;--sl-t-media:180ms}
+
+/* Cores de botões, links, campos e linhas mudam suavemente no passar do mouse. */
+a,button,summary,input,select,textarea,.sl-nav__item,.sl-menu__item,.sl-icone-botao,.sl-tema,tbody tr{
+  transition:color var(--sl-t-rapida) ease,background-color var(--sl-t-rapida) ease,border-color var(--sl-t-rapida) ease}
+
+/* Menus (⚙, Documentos ▾) e blocos recolhíveis: aparecem esmaecendo, sem se mover. */
+details[open]>.sl-menu__lista,details[open]>*:not(summary){animation:sl-aparecer var(--sl-t-media) ease-out both}
+
+/* Avisos aparecem esmaecendo. */
+.sl-aviso{animation:sl-aparecer var(--sl-t-media) ease-out both}
+
+/* Troca de tema Sol ⇄ Lua: as cores mudam juntas, sem o "pisca" do claro para o escuro. */
+html.sl-trocando-tema,html.sl-trocando-tema *{transition:background-color 240ms ease,color 240ms ease,border-color 240ms ease !important}
+
+/* Preço recém-usado na mesa de pesquisa: fundo dourado que some sozinho (só cor de fundo, o texto não se mexe). */
+.sl-recem-usado{animation:sl-brilho 1.1s ease-out both}
+
+@keyframes sl-aparecer{from{opacity:0}to{opacity:1}}
+@keyframes sl-brilho{from{background-color:rgba(233,162,59,.28)}to{background-color:transparent}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important}}
+@media print{*,*::before,*::after{animation:none !important;transition:none !important}}

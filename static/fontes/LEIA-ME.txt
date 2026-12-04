@@ -1,0 +1,3 @@
+IBM Plex Sans (400/500/600), Mono (400/500) e Serif (500/600), subconjunto latino (inclui acentos do português).
+Origem: pacote @fontsource 5.1.0 (cdn.jsdelivr.net), licença SIL Open Font License 1.1 (IBM).
+Servidas localmente para o sistema funcionar sem internet (pedido do design do Claude Design, 14/10/2026).

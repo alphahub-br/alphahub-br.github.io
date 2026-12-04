@@ -1,0 +1,10 @@
+{
+ "prints": {
+  "1|36.90|acesso em 02/12/2026 às 14:44": {
+   "arquivo": "print_1.png",
+   "sha256": "d06d8b3381532c5bd9fb050003126d12bcbc6256cf1a178b51103868459648e8"
+  }
+ },
+ "pdf": "relatorio.pdf",
+ "pdf_sha256": "979334bb94fceb656d77446f6bbf4644c523a0f0fcb045e621ef2c59e5f8baff"
+}
