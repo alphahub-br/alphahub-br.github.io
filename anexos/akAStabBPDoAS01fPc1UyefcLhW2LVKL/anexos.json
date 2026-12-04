@@ -1,3 +1,5 @@
 {
- "prints": {}
+ "prints": {},
+ "pdf": "relatorio.pdf",
+ "pdf_sha256": "5832c992a9f80d08e02c4de06163402ee2c935f68ab9df7ec212410dbe0c58ab"
 }
