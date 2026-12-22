@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Proposta 3 para 16 a 32 px: sol, lua e o chão -->
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173f72"/>
+      <stop offset="1" stop-color="#0e2647"/>
+    </linearGradient>
+    <clipPath id="placa"><rect x="4" y="4" width="248" height="248" rx="48"/></clipPath>
+    <mask id="crescente"><rect width="256" height="256" fill="#fff"/><circle cx="210" cy="58" r="32" fill="#000"/></mask>
+  </defs>
+  <rect x="4" y="4" width="248" height="248" rx="48" fill="url(#ceu)"/>
+  <g clip-path="url(#placa)">
+    <circle cx="190" cy="76" r="38" fill="#e9edf7" mask="url(#crescente)"/>
+    <circle cx="98" cy="166" r="66" fill="#f6b81f"/>
+    <rect x="0" y="190" width="256" height="70" fill="#0b2445"/>
+  </g>
+</svg>

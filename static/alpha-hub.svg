@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Proposta 3 "Sol e Lua no Cariri": o sol nascendo no lajedo e a lua no mesmo céu — os modos Sol e Lua do sistema -->
+  <defs>
+    <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#173f72"/>
+      <stop offset="1" stop-color="#0e2647"/>
+    </linearGradient>
+    <clipPath id="placa"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+    <mask id="crescente"><rect width="256" height="256" fill="#fff"/><circle cx="202" cy="60" r="24" fill="#000"/></mask>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#ceu)"/>
+  <g clip-path="url(#placa)">
+    <circle cx="188" cy="72" r="27" fill="#e9edf7" mask="url(#crescente)"/>
+    <circle cx="150" cy="48" r="4" fill="#e9edf7"/>
+    <circle cx="226" cy="122" r="3" fill="#e9edf7" opacity=".8"/>
+    <circle cx="104" cy="160" r="76" fill="#f6b81f" opacity=".2"/>
+    <circle cx="104" cy="160" r="56" fill="#f6b81f"/>
+    <ellipse cx="66" cy="194" rx="50" ry="32" fill="#0b2445"/>
+    <ellipse cx="184" cy="188" rx="66" ry="42" fill="#0b2445"/>
+    <rect x="0" y="202" width="256" height="56" fill="#0b2445"/>
+    <path d="M148 166c10-12 26-17 40-15" fill="none" stroke="#28507f" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="50.5" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="3"/>
+</svg>
